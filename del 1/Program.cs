@@ -26,31 +26,27 @@
 // }
 
 // 5
-while(true)
-{
-   Console.WriteLine(""); 
-   
-}
-
-
-
-
-
-
-
-
-
-
-
-
-Console.ReadLine();
-
-
-
-
+// string pass = "";
+// while(pass != "king")
+// {
+//      Console.WriteLine("skriv rätt lösenord"); 
+//      pass = Console.ReadLine();
+// }
+    
+// 6
 
 
 
 
 
 Console.ReadLine();
+
+
+
+
+
+
+
+
+
+
