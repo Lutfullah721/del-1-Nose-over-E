@@ -33,7 +33,27 @@
 //      pass = Console.ReadLine();
 // }
     
-// 6
+//6 & 7
+// Console.WriteLine("Skriv ett tal");
+
+// string text = Console.ReadLine();
+
+// if (int.TryParse(text, out int tal))
+
+// {
+//     Console.WriteLine(tal * 2);
+// }
+
+// else
+// {
+//     Console.WriteLine("det där är inte en siffra!");
+// }
+
+//8
+
+
+
+
 
 
 
