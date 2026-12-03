@@ -50,6 +50,28 @@
 // }
 
 //8
+// for (int i = 0; i < 5; i++)
+// {
+//     Console.Write("Skriv in ett tal: ");
+//     int tal = int.Parse(Console.ReadLine());
+
+//     if (tal > 5)
+//     {
+//         Console.WriteLine("högre än 5!");
+//     }
+// }
+
+//9
+// Console.WriteLine("Skriv ett tal:");
+
+// while (!int.TryParse(Console.ReadLine(), out int tal))
+// {
+//     Console.WriteLine("fel, skriv ett tal:");
+// }
+
+// Console.WriteLine("Bra du skrev in ett tal");
+
+//10
 
 
 
